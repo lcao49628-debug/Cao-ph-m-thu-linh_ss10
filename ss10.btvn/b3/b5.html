@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Món Nổi Bật Hôm Nay</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    width:100%
+}
+
+.title {
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;  
+}
+
+.card h4 {
+    margin: 10px 0 4px;
+}
+
+.price {
+    color: #e67e22;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.big {
+    flex: 0 0 calc(60% - 14px);
+}
+
+.small {
+    flex: 0 0 calc(20% - 14px);
+}
+
+.half {
+    flex: 0 0 calc(50% - 10px);
+}
+    </style>
+</head>
+<body>
+
+<h2 class="title">Món Nổi Bật Hôm Nay</h2>
+
+<div class="menu">
+   
+    <div class="card big">
+        <img src="https://th.bing.com/th/id/OIP.-ve95w8jcjPgCjRisUO_9AHaE8?w=247&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3">
+        <h4>Grilled Wagyu Beef Tenderloin</h4>
+        <p class="price">1.200.000 đ</p>
+    </div>
+
+    <div class="card small">
+        <img src="https://th.bing.com/th/id/OIP.aiDPw1oqBbsDPgoaywzYjwHaHa?w=194&h=194&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3">
+        <h4>Seared Scallops</h4>
+        <p class="price">320.000 đ</p>
+    </div>
+
+    <div class="card small">
+        <img src="https://th.bing.com/th/id/OIP.2vlrnRfzoEWGAcV8mTbFKQHaHa?w=194&h=194&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3">
+        <h4>Truffle Deviled Eggs</h4>
+        <p class="price">180.000 đ</p>
+    </div>
+
+    
+    <div class="card half">
+        <img src="https://th.bing.com/th/id/OIP.-VJYqeIZ6VEOsOgkeq3tBgHaHa?w=194&h=194&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3">
+        <h4>Lobster Bisque</h4>
+        <p class="price">420.000 đ</p>
+    </div>
+
+    <div class="card half">
+        <img src="https://th.bing.com/th/id/OIP.DLis8eP4zaj_vYkeMukDZwHaFl?w=211&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3">
+        <h4>Pan-Seared Foie Gras</h4>
+        <p class="price">580.000 đ</p>
+    </div>
+</div>
+
+</body>
+</html>

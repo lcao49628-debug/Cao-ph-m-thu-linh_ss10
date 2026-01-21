@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        .header {
+            width: 100%;
+            height: 600px;
+            position: relative;
+        }
+
+        .image img {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+
+            filter: brightness(60%);
+        }
+
+        .text {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            color: white;
+            top: 0%;
+            left: 0%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-content: center;
+            text-align: center;
+        }
+
+        .ss1 {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+            background-color: aliceblue;
+            padding-top: 40px;
+            padding-bottom: 40px;
+        }
+
+        .box {
+            width: 300px;
+            height: 300px;
+            position: relative;
+            border-radius: 15px;
+            margin: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.259);
+
+        }
+
+        .type {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            color: white;
+            top: 0%;
+            left: 0%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            text-align: center;
+            gap: 15px;
+        }
+
+        .type p {
+            margin-bottom: 15px;
+            font-size: 17px;
+        }
+
+        .type h3 {
+            font-size: 28px;
+        }
+
+        .pic {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            filter: brightness(60%);
+            border-radius: 15px;
+
+        }
+
+        .title2 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: white;
+        }
+
+        .title2 h2 {
+            font-size: 47.5px;
+        }
+
+        .inputt {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .inputt input {
+            width: 300px;
+            height: 50px;
+            border-radius: 15px;
+            margin: 20px;
+            border: none;
+            text-align: center;
+            padding: 3px;
+        }
+
+        button {
+            text-align: center;
+            background-color: rgb(255, 255, 255);
+            color: #8B0000;
+            width: 300px;
+            height: 50px;
+            border: none;
+            border-radius: 25px;
+            margin: 20px;
+            font-style: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: #1E1E1E;
+            color: white;
+        }
+    </style>
+</head>
+
+<body style="background-color: antiquewhite;">
+
+    <header>
+        <div class="header">
+            <div class="image">
+                <img src="./img/header.png" alt="">
+            </div>
+            <div class="text">
+                <h1>Đặt Bàn Tại La Belle Époque</h1>
+                <p>Trải nghiệm không gian Fine Dining sang trọng và dịch vụ hoàn hảo.</p>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="ss1">
+            <div class="box">
+                <div><img class="pic" src="./img/kgc.jpg" alt=""></div>
+                <div class="type">
+                    <h3>Không Gian Chính</h3>
+                    <p>Sang trọng với ánh sáng ấm áp</p>
+                </div>
+
+            </div>
+            <div class="box">
+                <div><img class="pic" src="./img/bantiectinhte.jpg" alt=""></div>
+                <div class="type">
+                    <h3>Bàn Tiệc Tinh Tế</h3>
+                    <p>Bộ đồ ăn cao cấp và bố trí hoàn</p>
+                </div>
+
+            </div>
+            <div class="box">
+                <div><img class="pic" src="./img/monannghethuat.jpg" alt=""></div>
+                <div class="type">
+                    <h3>Món Ăn Nghệ Thuật</h3>
+                    <p>Plating đỉnh cao từ đầu bếp</p>
+                </div>
+
+            </div>
+            <div class="box">
+                <div><img class="pic" src="./img/monchinhcaocap.png" alt=""></div>
+                <div class="type">
+                    <h3>Món Chính Cao Cấp</h3>
+                    <p>Nguyên liệu tươi và sáng tạo</p>
+                </div>
+
+            </div>
+            <div class="box">
+                <div><img class="pic" src="./img/bananlangman.jpg" alt=""></div>
+                <div class="type">
+                    <h3>Bàn Ăn Lãng Mạn</h3>
+                    <p>Nến, hoa và không khí riêng tư</p>
+                </div>
+
+            </div>
+            <div class="box">
+                <div><img class="pic" src="./img/bephiendai.jpg" alt=""></div>
+                <div class="type">
+                    <h3>Bếp Mở Hiện Đại</h3>
+                    <p>Xem đầu bếp chế biến trực tiếp</p>
+                </div>
+
+            </div>
+            <div class="box">
+                <div><img class="pic" src="./img/trangmieng.png" alt=""></div>
+                <div class="type">
+                    <h3>Món Tráng Miệng Tinh Tế</h3>
+                    <p>Edible flowers và plating nghệ thuật</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </section>
+    <section style="background-color: #8B0000;padding-top: 40px;
+    padding-bottom: 40px;">
+        <div class="title2">
+            <h2>Đặt Bàn Ngay Hôm Nay</h2>
+            <p>Chúng tôi sẽ liên hệ xác nhận trong vòng 1 giờ.</p>
+        </div>
+        <div>
+            <form action="" class="inputt">
+                <input type="text" placeholder="Tên của bạn">
+                <input type="number" placeholder="Số điện thoại">
+                <input type="email" placeholder="Email">
+                <input type="date">
+                <input type="time">
+                <input type="number" placeholder="Số lượng khách">
+            </form>
+            <div style="text-align: center;"><button type="submit">Đặt bàn ngay</button></div>
+
+
+
+        </div>
+    </section>
+    <footer>
+        <div>
+            <p>©2025 La Belle Époque - Fine Dining Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
